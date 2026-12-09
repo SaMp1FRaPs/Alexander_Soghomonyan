@@ -1,4 +1,4 @@
--- How Many Films
+-- How Many Films ?
 
 SELECT COUNT(id) AS total_movies
 FROM movies;

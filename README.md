@@ -6,15 +6,15 @@
 
 Five names. One cinema. An epic crew that turned a database of films, halls, and sold tickets into something worth premiering.
 
-Each name below links to that contributor’s own branch and the pull request that was merged from it.
+Each name below links to that contributor’s `answers.sql` and the pull request that was merged from it.
 
-| Contributor | Branch | Pull request |
+| Contributor | answers.sql | Pull request |
 | --- | --- | --- |
-| Arthur | [Youdzhi/Arthur](https://github.com/Youdzhi/cinema_project_sql/tree/Arthur) | [#9 Add Arthur's SQL answers](https://github.com/Youdzhi/cinema_project_sql/pull/9) |
-| Mari | [mariudumyan-design/Marine](https://github.com/mariudumyan-design/cinema_project_sql/tree/Marine) | [#3 Marine](https://github.com/Youdzhi/cinema_project_sql/pull/3) |
-| Alexander | [SaMp1FRaPs/Alexander_Soghomonyan](https://github.com/SaMp1FRaPs/Alexander_Soghomonyan/tree/Alexander_Soghomonyan) | [#4 Alexander soghomonyan](https://github.com/Youdzhi/cinema_project_sql/pull/4) |
-| Valter | [Player6526/Valter](https://github.com/Player6526/cinema_project_sql/tree/Valter) | [#8 Updated answers.sql](https://github.com/Youdzhi/cinema_project_sql/pull/8) |
-| Sipan | [SipanYG/Sipan](https://github.com/SipanYG/cinema_project_sql/tree/Sipan) | [#7 How many films ?](https://github.com/Youdzhi/cinema_project_sql/pull/7) |
+| Arthur | [answers/arthur/answers.sql](https://github.com/Youdzhi/cinema_project_sql/blob/Arthur/answers/arthur/answers.sql) | [#9 Add Arthur's SQL answers](https://github.com/Youdzhi/cinema_project_sql/pull/9) |
+| Mari | [answers/mari/answers.sql](https://github.com/mariudumyan-design/cinema_project_sql/blob/Marine/answers/mari/answers.sql) | [#3 Marine](https://github.com/Youdzhi/cinema_project_sql/pull/3) |
+| Alexander | [answers/Alexander/answers.sql](https://github.com/SaMp1FRaPs/Alexander_Soghomonyan/blob/Alexander_Soghomonyan/answers/Alexander/answers.sql) | [#4 Alexander soghomonyan](https://github.com/Youdzhi/cinema_project_sql/pull/4) |
+| Valter | [answers/valter/answers.sql](https://github.com/Player6526/cinema_project_sql/blob/Valter/answers/valter/answers.sql) | [#8 Updated answers.sql](https://github.com/Youdzhi/cinema_project_sql/pull/8) |
+| Sipan | [answers/sipan/answers.sql](https://github.com/SipanYG/cinema_project_sql/blob/Sipan/answers/sipan/answers.sql) | [#7 How many films ?](https://github.com/Youdzhi/cinema_project_sql/pull/7) |
 
 ## Assignment
 1. Run the `database.sql` file in SQLite (or on https://sqliteonline.com).

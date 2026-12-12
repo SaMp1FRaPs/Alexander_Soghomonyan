@@ -1,5 +1,11 @@
 # Project: “Cinema” database
 
+## Contributors
+
+**Arthur, Mari, Alexander, Valter & Sipan**
+
+Five names. One cinema. An epic crew that turned a database of films, halls, and sold tickets into something worth premiering.
+
 ## Assignment
 1. Run the `database.sql` file in SQLite (or on https://sqliteonline.com).
 2. Write an SQL query for each of the 10 questions below.

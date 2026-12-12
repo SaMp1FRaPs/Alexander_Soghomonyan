@@ -6,6 +6,16 @@
 
 Five names. One cinema. An epic crew that turned a database of films, halls, and sold tickets into something worth premiering.
 
+Each name below links to that contributor’s branch and their pull request. Both stay visible on this public repository.
+
+| Contributor | Branch | Pull request |
+| --- | --- | --- |
+| Arthur | [Arthur](https://github.com/Youdzhi/cinema_project_sql/tree/Arthur) | [#9 Add Arthur's SQL answers](https://github.com/Youdzhi/cinema_project_sql/pull/9) |
+| Mari | [Marine](https://github.com/Youdzhi/cinema_project_sql/tree/Marine) | [#3 Marine](https://github.com/Youdzhi/cinema_project_sql/pull/3) |
+| Alexander | [Alexander_Soghomonyan](https://github.com/Youdzhi/cinema_project_sql/tree/Alexander_Soghomonyan) | [#4 Alexander soghomonyan](https://github.com/Youdzhi/cinema_project_sql/pull/4) |
+| Valter | [Valter](https://github.com/Youdzhi/cinema_project_sql/tree/Valter) | [#8 Updated answers.sql](https://github.com/Youdzhi/cinema_project_sql/pull/8) |
+| Sipan | [Sipan](https://github.com/Youdzhi/cinema_project_sql/tree/Sipan) | [#7 How many films ?](https://github.com/Youdzhi/cinema_project_sql/pull/7) |
+
 ## Assignment
 1. Run the `database.sql` file in SQLite (or on https://sqliteonline.com).
 2. Write an SQL query for each of the 10 questions below.
